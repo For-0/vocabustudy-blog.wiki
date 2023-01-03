@@ -37,7 +37,7 @@ Alright, now you're done making your article code. Now, what? Time to add it to 
 
 ```
             <!--    BEGINNING This is the latest post. Move this down to Previous Posts if it is not the most current.        -->
-(some code)
+                 (some code)
             <!--    END This is the latest post. Move this down to Previous Posts if it is not the most current.        -->
 ```
 
@@ -45,7 +45,9 @@ Copy the code in between the `BEGINNING` and `END` comments, and then replace it
 
 Now, find the below line of code: 
 
-`            <!--    BEGINNING These are the Previous Posts. If there is a new Latest Post, move the current Latest Post directly under here.        -->`
+```
+            <!--    BEGINNING These are the Previous Posts. If there is a new Latest Post, move the current Latest Post directly under here.        -->
+```
 
 Copy and paste the `(some code)` article code you copied previously **directly underneath this comment.** Essentially, you are adding the previous "latest post" to the top of the "previous posts" category.
 
