@@ -4,7 +4,7 @@
 
 ## Creating your Post
 
-We use Bulma as the UI Kit for the Vocabustudy Blog. That means an article's HTML code will look like this:
+We use [Bulma](https://bulma.io) as the UI Kit for the Vocabustudy Blog. That means an article's HTML code will look like this:
 
 ```
 <div class="card article">
