@@ -1,7 +1,5 @@
 **Only Vocabustudy Blog Editors will find use from this page. You don't need this if you aren't a blog editor.**
 
-# How to Add a Post to the Blog
-
 ## Creating your Post
 
 We use [Bulma](https://bulma.io) as the UI Kit for the Vocabustudy Blog. That means an article's HTML code will look like this:
