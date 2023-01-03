@@ -1,1 +1,1 @@
-Welcome to the vocabustudy-blog wiki!
+Welcome to the Vocabustudy Blog Wiki, where we have... one page.
