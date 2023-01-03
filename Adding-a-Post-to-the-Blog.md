@@ -31,6 +31,8 @@ This is a lot! What do you really need to edit? 4 Lines of code, really. Look at
 3. This is the date. Replace `Jan 3, 2023` with the date. Write the first three letters of the month, followed by the number of the month, followed by the four-digit year. Be sure to add commas and spaces!
 4. This is the article's body. This `<div>` is where you can go wild. Add images, text decoration, subtitles, and more! Be sure to keep it professional.
 
+## Adding Your Post to the Website
+
 Alright, now you're done making your article code. Now, what? Time to add it to [the index.html file.](https://github.com/For-0/vocabustudy-blog/blob/main/index.html)
 
 1. Find the below section the code:
