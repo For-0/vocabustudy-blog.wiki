@@ -2,56 +2,57 @@
 
 ## Creating your Post
 
-We use [Bulma](https://bulma.io) as the UI Kit for the Vocabustudy Blog. That means an article's HTML code will look like this:
+We use [Bulma](https://bulma.io) as the UI Kit for the Vocabustudy Blog. We also use Eleventy to make static site generation super easy (says the person who spent hours trying to fix a timezone bug)
 
+To create a post, you'll need to create a Markdown or Pug file in the [posts](https://github.com/For-0/vocabustudy-blog/tree/main/_src/views/posts) folder.
+
+To ensure that your file is detected as a post, add this YAML to the top
+
+```yaml
+---
+title: Your Post Title
+author: Your Github Username
+tags:
+    - put
+    - your tags
+    - here
+---
 ```
-<div class="card article">
-                <div class="card-content">
-                    <div class="media">
-                        <div class="media-content has-text-centered">
-                            <p class="title article-title">Cool Article Name</p> // *** 1.
-                            <div class="tags has-addons level-item">
-                                <span class="tag is-rounded is-primary"><a href="https://github.com/IMGROOT2" style="color:white">Ruhan Gupta</a></span> // *** 2.
-                                <span class="tag is-rounded">Jan 3, 2023</span> // *** 3.
-                            </div>
-                        </div>
-                    </div>
-                    <div class="content article-body">
-                        <p>Cool Article Info</p> // *** 4.
-                    </div>
-                </div>
-            </div>
+After that, you can go wild with Markdown. Add images, text decoration, subtitles, code blocks, and more! Be sure to keep it professional.
+
+## Previewing locally
+
+You'll need to clone the repo and install NPM modules. When that's done, run `npm run watch` to start the development server. You should see your post on the front page!
+
+## Pitfalls
+
+### Your post has the same name, and consequently, the same URL as another post
+
+The post URL is determined from the name. If this happens, add
+```diff
+title: Your Post Title
+author: Your Github Username
+tags:
+    - put
+    - your tags
+    - here
++post_slug: your-unique-post-url
 ```
-This is a lot! What do you really need to edit? 4 Lines of code, really. Look at the above snippet for the 4 lines you need to change.
+to the YAML
 
-1. This is the name of the article. Replace `Cool Article Name` with the name of your article.
-2. This is the author's information. Replace `https://github.com/IMGROOT2` with your favorite social link, and `Ruhan Gupta` with your full name.
-3. This is the date. Replace `Jan 3, 2023` with the date. Write the first three letters of the month, followed by the number of the month, followed by the four-digit year. Be sure to add commas and spaces!
-4. This is the article's body. This `<div>` is where you can go wild. Add images, text decoration, subtitles, and more! Be sure to keep it professional.
+### You need to change the post creation date
 
-## Adding Your Post to the Website
-
-Alright, now you're done making your article code. Now, what? Time to add it to [the index.html file.](https://github.com/For-0/vocabustudy-blog/blob/main/index.html)
-
-1. Find the below section the code:
-
+Add
+```diff
+title: Your Post Title
+author: Your Github Username
+tags:
+    - put
+    - your tags
+    - here
++date: YYYY-MM-DDTHH:MM:00.0 (make sure to type "T" for time)
 ```
-            <!--    BEGINNING This is the latest post. Move this down to Previous Posts if it is not the most current.        -->
-                 (some code)
-            <!--    END This is the latest post. Move this down to Previous Posts if it is not the most current.        -->
-```
-
-Copy the code in between the `BEGINNING` and `END` comments, and then replace it with your article code. You have just added your post to the latest posts section!
-
-Now, find the below line of code: 
-
-```
-            <!--    BEGINNING These are the Previous Posts. If there is a new Latest Post, move the current Latest Post directly under here.        -->
-```
-
-Copy and paste the `(some code)` article code you copied previously **directly underneath this comment.** Essentially, you are adding the previous "latest post" to the top of the "previous posts" category.
-
-You have added the second-latest post to the top of the previous posts' category. Great job!
+to the YAML
 
 That's all! Save the code, commit, and push the code to GitHub. You're done now! You likely will not need this tutorial Wiki page again, but it's a helpful reminder if you need one.
 
