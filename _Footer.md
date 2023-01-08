@@ -1,1 +1,1 @@
-©️ 2023 For Zero Applications. Created by Ruhan Gupta. All rights reserved.
+©️ 2023 For Zero Applications. Created by Siddhant Kameswar and Ruhan Gupta. All rights reserved.
